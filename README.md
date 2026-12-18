@@ -4,7 +4,7 @@ This project focuses on analyzing Blinkit's sales data to understand overall bus
 
 The dashboard provides a detailed analysis of key business metrics, including total sales, average sales, number of items, and average customer ratings. It also explores sales performance across different item types, fat content categories, outlet sizes, outlet locations, and outlet types.
 
-Key Areas of Analysis:
+**Key Areas of Analysis:**
 
 - Sales Performance: Analyzed total sales, average sales, and number of items sold.
 - Product Analysis: Explored sales across different item categories and fat content types.
