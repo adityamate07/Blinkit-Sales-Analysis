@@ -1,4 +1,4 @@
-Blinkit Sales Analysis – Power BI Dashboard
+**Blinkit Sales Analysis – Power BI Dashboard**
 
 This project focuses on analyzing Blinkit's sales data to understand overall business performance, product distribution, and outlet performance. An interactive Power BI dashboard was developed to transform raw sales data into meaningful insights and support data-driven decision-making.
 
